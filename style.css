@@ -1,0 +1,86 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{background:linear-gradient(135deg,#fce3ec,#e0f7fa);color:#222;}
+
+header{background:#111;color:#fff;text-align:center;padding:15px;}
+
+nav a{color:white;margin:5px;text-decoration:none;font-size:14px;}
+
+/* ==========================
+   DARK MODE
+========================= */
+.dark-mode {
+    background: #111;
+    color: #fff;
+}
+
+.dark-mode header {
+    background: #222;
+    color: #fff;
+}
+
+.dark-mode nav a {
+    color: #ff69b4; /* Hotpink links in dark mode */
+}
+
+.dark-mode section {
+    background: #1a1a1a;
+    color: #fff;
+    border-radius: 15px;
+    padding: 60px 20px;
+}
+
+.dark-mode .card {
+    background: #222;
+    color: #fff;
+}
+
+.dark-mode footer {
+    background: #222;
+    color: #fff;
+}
+
+
+#musicBtn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    padding: 15px;
+    border-radius: 50%;
+    border: none;
+    background: hotpink;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#musicBtn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+
+.about-container{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+.profile-img{width:250px;border-radius:50%;}
+
+section{padding:60px 20px;max-width:1000px;margin:auto;}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+
+.card{background:#fff;padding:20px;border-radius:15px;text-align:center;transition:0.3s;}
+.card:hover{transform:translateY(-8px);}
+
+.card img{width:240px;height:240px;border-radius:10px;}
+
+.hidden{opacity:0;transform:translateY(40px);}
+.show{opacity:1;transform:translateY(0);transition:0.8s;}
+
+#progressBar{position:fixed;top:0;height:5px;background:hotpink;width:0%;}
+
+.tagline{font-size:0.9rem;}
+.goal{color:hotpink;}
+
+footer{text-align:center;padding:20px;background:#111;color:white;}
